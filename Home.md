@@ -1,1 +1,3 @@
-Welcome to the rails_sortable wiki!
+# Use cases
+
+- [Multiple classes](Multiple classes)
