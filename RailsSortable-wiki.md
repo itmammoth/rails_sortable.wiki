@@ -1,0 +1,3 @@
+# Use cases
+
+* Multiple classes
